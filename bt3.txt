@@ -1,0 +1,101 @@
+Vấn đề: “Big Ball of Mud”
+
+Khi hệ thống phát triển không kiểm soát:
+
+Code không có cấu trúc rõ ràng
+Logic nghiệp vụ nằm rải rác
+Khó hiểu, khó sửa, khó mở rộng
+
+Hệ quả:
+
+Dev mới mất nhiều thời gian để hiểu hệ thống
+Bug xuất hiện thường xuyên
+Mỗi thay đổi nhỏ có thể gây lỗi lớn
+Domain-Driven Design là gì
+
+DDD là phương pháp thiết kế phần mềm tập trung vào:
+
+Mô hình hóa nghiệp vụ
+Giao tiếp chặt chẽ giữa developer và domain expert
+Xây dựng hệ thống xoay quanh logic cốt lõi của doanh nghiệp
+Ưu điểm của DDD
+1. Gắn kết chặt chẽ giữa code và nghiệp vụ
+Code phản ánh trực tiếp logic business
+Giảm khoảng cách giữa kỹ thuật và thực tế
+
+Ví dụ:
+
+Thay vì dùng tên chung chung như processData
+DDD sẽ dùng tên mang ý nghĩa nghiệp vụ như approveOrder
+2. Ubiquitous Language (Ngôn ngữ chung)
+Dev và Business dùng cùng một ngôn ngữ
+Tránh hiểu sai yêu cầu
+
+Lợi ích:
+
+Giảm sai lệch khi implement
+Tăng hiệu quả giao tiếp
+3. Phân tách rõ ràng domain (Bounded Context)
+Mỗi phần nghiệp vụ có phạm vi riêng
+Tránh xung đột logic
+4. Tập trung vào Core Domain
+Ưu tiên phần tạo ra giá trị chính cho doanh nghiệp
+Không lãng phí tài nguyên vào phần phụ
+5. Dễ mở rộng và bảo trì
+Hệ thống có cấu trúc rõ ràng
+Thay đổi ít ảnh hưởng lan rộng
+Nhược điểm và thách thức của DDD
+1. Đường cong học tập cao
+Khái niệm nhiều:
+Entity
+Value Object
+Aggregate
+Repository
+Dev mới khó tiếp cận
+2. Tốn thời gian phân tích nghiệp vụ
+Cần nhiều buổi trao đổi với domain expert
+Không phù hợp nếu deadline gấp
+3. Over-engineering với dự án nhỏ
+Áp dụng DDD cho hệ thống đơn giản là dư thừa
+Làm chậm tiến độ
+4. Yêu cầu team có kinh nghiệm
+Nếu team yếu:
+áp dụng sai
+code còn rối hơn trước
+5. Khó triển khai ban đầu
+Phải thay đổi tư duy:
+từ code-centric → business-centric
+Khi nào nên áp dụng DDD
+
+DDD phù hợp khi:
+
+Hệ thống có nghiệp vụ phức tạp
+Domain thay đổi liên tục
+Cần maintain lâu dài
+Có sự tham gia của domain expert
+Khi nào không nên áp dụng
+
+Không nên dùng DDD khi:
+
+Dự án nhỏ, đơn giản
+Chỉ cần CRUD cơ bản
+Deadline ngắn
+Team chưa đủ kinh nghiệm
+Mối quan hệ giữa DDD và thành công dự án
+
+DDD không giúp bạn code nhanh hơn ở giai đoạn đầu,
+nhưng giúp bạn không chết dần về sau.
+
+Lợi ích dài hạn:
+
+Hệ thống dễ hiểu
+Logic rõ ràng
+Giảm bug
+Dễ mở rộng
+
+Ngược lại:
+Không áp dụng tư duy domain trong hệ thống phức tạp sẽ dẫn đến:
+
+Code rối
+Khó bảo trì
+Chi phí tăng cao
